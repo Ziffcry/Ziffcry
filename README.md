@@ -8,7 +8,7 @@
 
 ## About
 
-I’m a Computer Science student at UiTM focused on data analytics and web development. I build Power BI dashboards and web apps, from Malaysian education planning to tools for Malay literature.
+I’m a Computer Science student at UiTM interested in web development, machine learning, and data analytics. I enjoy building web apps, training predictive models, and turning data into dashboards and useful insights.
 
 ## Tools
 
