@@ -1,14 +1,14 @@
 <div align="center">
 
-# Hi, I'm Nazif Udin 👋
+# Nazif Udin
 
-### Computer science student · Data analyst · Web developer
+Computer Science student at UiTM · Data analyst · Web developer
 
-I build dashboards, web apps and small AI projects, with a focus on useful tools and clear interfaces.
+Power BI dashboards, web applications and machine learning projects.
 
 <img src="study-desk.gif" alt="Animated pixel-art desk as a monitor cycles through six of Nazif's software and data projects while a cat naps nearby" width="800">
 
-*A little desk, a rotating project screen and one very relaxed cat.*
+*The weather panel follows Kuala Terengganu. The project screen rotates through my work.*
 
 </div>
 
