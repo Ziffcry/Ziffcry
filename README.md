@@ -19,5 +19,5 @@ I study Computer Science at UiTM and work on data analysis and web development p
 - **[BurnoutGuard](https://github.com/Ziffcry/BurnoutGuard)** · A student screening demo and counsellor dashboard.
 - **[Telco Churn Dashboard](https://github.com/Ziffcry/Telco-Churn-Dashboard)** · Power BI analysis of customer churn and retention.
 
-[More projects](https://github.com/Ziffcry?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/nazif-udin-6622a0401/)
+[Portfolio](https://portfolio.nazifudin.workers.dev/) · [More projects](https://github.com/Ziffcry?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/nazif-udin-6622a0401/)
 
