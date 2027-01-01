@@ -1,8 +1,6 @@
 <div align="center">
 
-# Nazif Udin
-
-Computer Science student · Data analyst · Web developer
+<img src="profile-banner.png" alt="Gold pixel-art banner reading Nazif Udin, Computer Science, Data, Web" width="100%">
 
 <img src="study-desk.gif" alt="Pixel-art desk with local weather, a monitor cycling through Nazif's projects, and a large gray-and-white cat" width="800">
 
