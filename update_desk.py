@@ -43,7 +43,7 @@ for frame in range(108):
   for wy in range(y+4,y+h-2,6):
    for wx in range(x+3,x+w-2,6):d.rectangle((wx,wy,wx+2,wy+2),fill="#4f9f9d" if (wx+wy+frame)%3 else "#e4bd6d")
  d.rectangle((25,28,139,57),fill="#18253a")
- tx(d,(28,31),"KUALA TERENGGANU","#dce7f2",regular)
+ tx(d,(28,31),"LOCAL WEATHER","#dce7f2",regular)
  tx(d,(28,44),f"{condition}  {temperature}C","#f5ce7b",bold)
  if code in (0,1):
   d.rectangle((123,35,127,39),fill="#f5ce7b");d.rectangle((124,33,126,41),fill="#f5ce7b");d.rectangle((121,37,129,37),fill="#f5ce7b")
@@ -59,27 +59,33 @@ for frame in range(108):
  name,stack,accent=projects[(frame//18)%len(projects)]
  tx(d,(177,61),name,accent,bold);tx(d,(177,78),stack,"#c3cede")
  d.rectangle((177,97,338,100),fill="#354154");d.rectangle((177,97,177+161*(frame%18+1)//18,100),fill=accent)
- # Seated long-haired silver tabby with a broad white bib and paws.
+ # Draw the seated long-haired silver tabby larger, with a white bib and paws.
+ def cat_rect(box,color):
+  cx,cy,scale=418,112,1.35
+  x1,y1,x2,y2=box
+  d.rectangle((round(cx+(x1-cx)*scale),round(cy+(y1-cy)*scale),
+               round(cx+(x2-cx)*scale),round(cy+(y2-cy)*scale)),fill=color)
  for y,left,right in [(105,405,422),(108,400,427),(112,395,432),(117,392,435),(122,394,436),(127,399,432),(132,405,427)]:
-  d.rectangle((left,y,right,y+6),fill="#bcbcc0")
- d.rectangle((402,111,429,129),fill="#e6e4e0")
- d.rectangle((398,116,405,130),fill="#efeee9");d.rectangle((425,116,432,129),fill="#efeee9")
- d.rectangle((405,129,414,134),fill="#deddd9");d.rectangle((419,129,429,134),fill="#e8e7e2")
- d.rectangle((404,92,424,111),fill="#babac0")
- d.rectangle((400,96,428,106),fill="#b5b5bb")
- d.rectangle((403,87,410,97),fill="#b5b5bb");d.rectangle((420,87,428,97),fill="#b5b5bb")
- d.rectangle((405,90,408,95),fill="#827c82");d.rectangle((423,90,426,95),fill="#827c82")
- d.rectangle((407,96,421,100),fill="#85828a")
- d.rectangle((400,101,404,106),fill="#99989e");d.rectangle((424,101,428,106),fill="#99989e")
- d.rectangle((406,101,410,104),fill="#c6bb83");d.rectangle((419,101,423,104),fill="#c6bb83")
+  cat_rect((left,y,right,y+6),"#bcbcc0")
+ cat_rect((402,111,429,129),"#e6e4e0")
+ cat_rect((398,116,405,130),"#efeee9");cat_rect((425,116,432,129),"#efeee9")
+ cat_rect((405,129,414,134),"#deddd9");cat_rect((419,129,429,134),"#e8e7e2")
+ cat_rect((404,92,424,111),"#babac0")
+ cat_rect((400,96,428,106),"#b5b5bb")
+ cat_rect((403,87,410,97),"#b5b5bb");cat_rect((420,87,428,97),"#b5b5bb")
+ cat_rect((405,90,408,95),"#827c82");cat_rect((423,90,426,95),"#827c82")
+ cat_rect((407,96,421,100),"#85828a")
+ cat_rect((400,101,404,106),"#99989e");cat_rect((424,101,428,106),"#99989e")
+ cat_rect((406,101,410,104),"#c6bb83");cat_rect((419,101,423,104),"#c6bb83")
  eye="#38363c" if frame%24 not in (0,1) else "#babac0"
- d.rectangle((407,101,409,104),fill=eye);d.rectangle((420,101,422,104),fill=eye)
- d.rectangle((402,105,408,108),fill="#e6e4e0");d.rectangle((421,105,427,108),fill="#e6e4e0")
- d.rectangle((413,105,417,108),fill="#796d70");d.rectangle((414,108,416,110),fill="#5b5054")
+ cat_rect((407,101,409,104),eye);cat_rect((420,101,422,104),eye)
+ cat_rect((402,105,408,108),"#e6e4e0");cat_rect((421,105,427,108),"#e6e4e0")
+ cat_rect((413,105,417,108),"#796d70");cat_rect((414,108,416,110),"#5b5054")
  # Slow tail swish and occasional green-gold eye blink.
- ty=116+int(2*math.sin(frame*math.pi/54));d.rectangle((431,ty,445,ty+2),fill="#b5b5bb");d.rectangle((442,ty-3,445,ty),fill="#a3a3aa")
+ ty=116+int(2*math.sin(frame*math.pi/54));cat_rect((431,ty,445,ty+2),"#b5b5bb");cat_rect((442,ty-3,445,ty),"#a3a3aa")
  tx(d,(18,161),"NAZIF UDIN","#b9c8d8",bold)
  frames.append(im.resize((W*S,H*S),Image.Resampling.NEAREST))
 frames[0].save(ROOT/"study-desk.gif",save_all=True,append_images=frames[1:],duration=180,loop=0,optimize=True,disposal=2)
-print(f"Kuala Terengganu: {condition}, {temperature}C, wind {wind} km/h")
+print(f"Local weather updated: {condition}, {temperature}C, wind {wind} km/h")
+
 

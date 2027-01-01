@@ -2,30 +2,24 @@
 
 # Nazif Udin
 
-Computer Science student at UiTM · Data analyst · Web developer
+Computer Science student · Data analyst · Web developer
 
-Power BI dashboards, web applications and machine learning projects.
-
-<img src="study-desk.gif" alt="Animated pixel-art desk with current Kuala Terengganu weather, a monitor cycling through six of Nazif's projects, and a gray-and-white cat" width="800">
+<img src="study-desk.gif" alt="Pixel-art desk with local weather, a monitor cycling through Nazif's projects, and a large gray-and-white cat" width="800">
 
 </div>
 
-## What I work with
+## About
 
-- **Programming** · Python · Java · C++ · PHP · SQL
-- **Data** · Power BI · DAX · Power Query · Excel
-- **AI and ML** · Scikit-learn · WEKA · RapidMiner · Gemini API
-- **Web and tools** · Flask · Streamlit · MySQL · Git
+I study Computer Science at UiTM and work on data analysis and web development projects.
+
+**Tools** · Python, Java, PHP, SQL, Power BI, DAX, Flask, Scikit-learn, Gemini API
 
 ## Selected projects
 
-- **[Bina Pantun](https://github.com/Ziffcry/BinaPantun)** · A Malay pantun writing tool with Gemma, optional Gemini editing and form checks.
-- **[BurnoutGuard](https://github.com/Ziffcry/BurnoutGuard)** · A student burnout risk screening demo with a Random Forest model and counsellor dashboard.
-- **[Cikgu Planner](https://github.com/Ziffcry/Cikgu-Planner-Dashboard)** · A Power BI dashboard for exploring Malaysian primary school staffing scenarios.
-- **[Telco Churn Dashboard](https://github.com/Ziffcry/Telco-Churn-Dashboard)** · Power BI analysis of churn patterns and customer retention.
-- **[Gurindam CMS](https://github.com/Ziffcry/Gurindam-CMS)** · A web-based collection and management system for traditional Malay gurindam.
-- **[CV Generator](https://github.com/Ziffcry/CV-Generator)** · A Java web app for creating a CV.
+- **[Cikgu Planner](https://github.com/Ziffcry/Cikgu-Planner-Dashboard)** · Power BI planning scenarios for Malaysian primary school staffing.
+- **[Bina Pantun](https://github.com/Ziffcry/BinaPantun)** · A Malay pantun writing app with Gemma and optional Gemini editing.
+- **[BurnoutGuard](https://github.com/Ziffcry/BurnoutGuard)** · A student screening demo and counsellor dashboard.
+- **[Telco Churn Dashboard](https://github.com/Ziffcry/Telco-Churn-Dashboard)** · Power BI analysis of customer churn and retention.
 
-## Find me
+[More projects](https://github.com/Ziffcry?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/nazif-udin-6622a0401/)
 
-[GitHub](https://github.com/Ziffcry) · [LinkedIn](https://www.linkedin.com/in/nazif-udin-6622a0401/)
