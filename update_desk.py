@@ -29,7 +29,7 @@ projects=[
 ("GURINDAM CMS","PHP / JAVASCRIPT / SQL","#cb8be8"),
 ("CV GENERATOR","JAVA / WEB","#8cc8ff")]
 def tx(d,xy,s,col,f=regular): d.text(xy,s,font=f,fill=col)
-for frame in range(18):
+for frame in range(108):
  im=Image.new("RGB",(W,H),"#101522");d=ImageDraw.Draw(im)
  d.rectangle((17,18,147,105),fill="#26334a",outline="#52627a",width=2)
  d.rectangle((23,24,141,100),fill="#101d34")
@@ -53,15 +53,23 @@ for frame in range(18):
   y=114+i*4;d.rectangle((52+i*3,y,137-i*2,y+5),fill=color,outline="#bac2cb");tx(d,(58+i*3,y),label,"#f3ecdf")
  d.rectangle((157,29,358,124),fill="#293244",outline="#91a6bd",width=2);d.rectangle((164,36,351,115),fill="#111b2a")
  d.rectangle((170,41,345,52),fill="#1c2b3d");d.rectangle((175,45,179,49),fill="#5be1ae");tx(d,(184,43),"ZIFFCRY / WORKSPACE","#d8e5ef")
- name,stack,accent=projects[(frame//3)%len(projects)]
+ name,stack,accent=projects[(frame//18)%len(projects)]
  tx(d,(177,60),"$ gh profile --now","#8ad6c6");tx(d,(177,74),"> "+name,accent,bold);tx(d,(177,87),stack,"#b8c5d5")
  d.rectangle((177,101,338,103),fill="#354154");d.rectangle((177,101,177+161*(frame%3+1)//3,103),fill=accent)
  tx(d,(177,108),"BUILDING WITH DATA AND CODE","#8494a9")
- d.rectangle((393,111,425,128),fill="#d9aa79");d.rectangle((398,101,423,117),fill="#e9bd8a")
- d.rectangle((399,98,406,105),fill="#e9bd8a");d.rectangle((416,98,423,105),fill="#e9bd8a")
- eye="#493c3c" if frame%6 not in (0,1) else "#e9bd8a"
- d.rectangle((404,107,406,109),fill=eye);d.rectangle((416,107,418,109),fill=eye)
- ty=113+int(2*math.sin(frame*math.pi/3));d.rectangle((423,ty,440,ty+2),fill="#d9aa79");d.rectangle((437,ty-3,440,ty),fill="#d9aa79")
+ d.rectangle((393,111,425,128),fill="#c4c3c0");d.rectangle((399,112,419,126),fill="#efeee9")
+ d.rectangle((398,101,423,117),fill="#b8b9bd")
+ d.rectangle((399,98,406,105),fill="#b8b9bd");d.rectangle((416,98,423,105),fill="#b8b9bd")
+ d.rectangle((401,100,404,103),fill="#746f77");d.rectangle((418,100,421,103),fill="#746f77")
+ # Soft gray tabby markings across the forehead and cheek.
+ d.rectangle((407,102,409,103),fill="#85838a");d.rectangle((413,102,415,103),fill="#85838a")
+ d.rectangle((410,101,412,104),fill="#85838a")
+ d.rectangle((400,108,402,110),fill="#929197");d.rectangle((419,108,421,110),fill="#929197")
+ eye="#424049" if frame%24 not in (0,1) else "#b8b9bd"
+ d.rectangle((404,107,406,109),fill="#c4bc75");d.rectangle((416,107,418,109),fill="#c4bc75")
+ d.rectangle((405,107,406,109),fill=eye);d.rectangle((417,107,418,109),fill=eye)
+ d.rectangle((410,110,412,112),fill="#806f72")
+ ty=113+int(2*math.sin(frame*math.pi/18));d.rectangle((423,ty,440,ty+2),fill="#c4c3c0");d.rectangle((437,ty-3,440,ty),fill="#c4c3c0")
  d.rectangle((374,136,448,153),fill="#1b2638",outline="#3b4b62");tx(d,(381,142),f"WIND {wind} KM/H","#9eb0c7")
  tx(d,(18,161),"NAZIF UDIN / COMPUTER SCIENCE","#b9c8d8",bold);tx(d,(350,161),"WEATHER: OPEN-METEO","#8292a8")
  frames.append(im.resize((W*S,H*S),Image.Resampling.NEAREST))

@@ -6,9 +6,7 @@ Computer Science student at UiTM · Data analyst · Web developer
 
 Power BI dashboards, web applications and machine learning projects.
 
-<img src="study-desk.gif" alt="Animated pixel-art desk as a monitor cycles through six of Nazif's software and data projects while a cat naps nearby" width="800">
-
-*The weather panel follows Kuala Terengganu. The project screen rotates through my work.*
+<img src="study-desk.gif" alt="Animated pixel-art desk with current Kuala Terengganu weather, a monitor cycling through six of Nazif's projects, and a gray-and-white cat" width="800">
 
 </div>
 
